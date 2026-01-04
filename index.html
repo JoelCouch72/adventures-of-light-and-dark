@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adventures of Light & Dark</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Main Content -->
+  <div id="reader">
+    <!-- Title Screen -->
+    <section id="title-screen" class="screen active">
+      <div class="title-content">
+        <h1>Adventures of Light & Dark</h1>
+        <p class="subtitle">A visual journey through twenty years of wisdom about darkness, light, and the practice of balance.</p>
+        <button id="begin-btn" class="begin-button">Begin</button>
+      </div>
+    </section>
+
+    <!-- Panel Display -->
+    <section id="panel-screen" class="screen">
+      <div class="panel-container">
+        <!-- Act Title (shown at start of each act) -->
+        <div id="act-title" class="act-title hidden">
+          <span class="act-number"></span>
+          <h2 class="act-name"></h2>
+        </div>
+
+        <!-- Panel Content -->
+        <div id="panel-content" class="panel-content">
+          <div class="panel-image-wrapper">
+            <img id="panel-image" src="" alt="">
+            <img class="panel-frame" src="writers_blood_frame_v1.svg" alt="" aria-hidden="true">
+          </div>
+          <div class="panel-text">
+            <h3 id="panel-title" class="panel-title"></h3>
+            <p id="panel-dialogue" class="dialogue"></p>
+            <p id="panel-intent" class="intent hidden"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="panel-nav">
+        <button id="prev-btn" class="nav-btn" aria-label="Previous panel">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <div class="progress">
+          <span id="current-panel">1</span> / <span id="total-panels">1</span>
+        </div>
+        <button id="next-btn" class="nav-btn" aria-label="Next panel">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </nav>
+    </section>
+
+    <!-- End Screen -->
+    <section id="end-screen" class="screen">
+      <div class="end-content">
+        <p class="end-text">The practice never ends.</p>
+        <button id="restart-btn" class="begin-button">Read Again</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="scripts/navigation.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,431 @@
+{
+  "title": "Adventures of Light & Dark",
+  "subtitle": "A visual journey through twenty years of wisdom about darkness, light, and the practice of balance.",
+  "notionPageUrl": "https://www.notion.so/2defc9bf159a816ca1e9ebc75fcde098",
+  "totalPanels": 47,
+  "panels": [
+    {
+      "order": 1,
+      "id": "1.1",
+      "title": "The Overtaking",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/cfe09247-9017-4597-8748-fa02c25d9eda/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Darkness always comes from behind, overtaking as if competing with the light.",
+      "isBreathingPanel": false,
+      "filename": "01_the_overtaking.jpg"
+    },
+    {
+      "order": 2,
+      "id": "1.2",
+      "title": "The Young Man",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/80e5bc52-a608-453f-958d-cce7ed1b6da4/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "When I was young, the darkness was more consuming than the light. I had much to learn.",
+      "isBreathingPanel": false,
+      "filename": "02_the_young_man.jpg"
+    },
+    {
+      "order": 3,
+      "id": "1.3",
+      "title": "The Escape",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/b2f03a4f-80bc-42b3-b247-83699a559412/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "I challenged myself to learn how to escape the darkness. How to stay in the light.",
+      "isBreathingPanel": false,
+      "filename": "03_the_escape.jpg"
+    },
+    {
+      "order": 4,
+      "id": "2.1",
+      "title": "The Same Reality",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/1defaa9f-15a0-4c68-8e72-b46f1cbeaccf/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "No matter my state of mind, my reality was the same. It was my perception that shifted.",
+      "isBreathingPanel": false,
+      "filename": "04_the_same_reality.jpg"
+    },
+    {
+      "order": 5,
+      "id": "2.2",
+      "title": "Too Much Light",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/bb2ffddb-9f16-41a1-a3b4-1ea7a7ae388a/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Too much time in the light\u2014arrogant, over-confident, ungrateful.",
+      "isBreathingPanel": false,
+      "filename": "05_too_much_light.jpg"
+    },
+    {
+      "order": 6,
+      "id": "2.3",
+      "title": "Too Much Dark",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/f661251c-cbcc-4c89-b612-62bab5cdbea7/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Too much time in the darkness\u2014self-doubt, discouragement, envy.",
+      "isBreathingPanel": false,
+      "filename": "06_too_much_dark.jpg"
+    },
+    {
+      "order": 7,
+      "id": "2.4",
+      "title": "Day and Night",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/5cf27749-a9cb-4456-b66c-adb7a2702d53/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Within the never-ending cycles of day and night, there is balance.",
+      "isBreathingPanel": false,
+      "filename": "07_day_and_night.jpg"
+    },
+    {
+      "order": 8,
+      "id": "2.5",
+      "title": "Forcing the Light",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/203fbf2a-7906-443a-b139-a0dd338a49d0/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "I developed skills to keep my mind in the light. I could force my way.",
+      "isBreathingPanel": false,
+      "filename": "08_forcing_the_light.jpg"
+    },
+    {
+      "order": 9,
+      "id": "2.6",
+      "title": "The Activity",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/7b38948e-0636-4ca2-b8ef-0e2ab2e9da28/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Get outdoors. Hike, cycle, challenge myself. These behaviors would more quickly bring the light.",
+      "isBreathingPanel": false,
+      "filename": "09_the_activity.jpg"
+    },
+    {
+      "order": 10,
+      "id": "2.7",
+      "title": "The Imbalance",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/8bf9d03f-582f-4bbd-ae77-8a20e5787a6f/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "This did not maintain balance.",
+      "isBreathingPanel": false,
+      "filename": "10_the_imbalance.jpg"
+    },
+    {
+      "order": 11,
+      "id": "3.1",
+      "title": "The Scary Place",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/6c5abac6-b330-4c3d-b33f-61e0a4b907c5/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "The darkness was scary. Unpleasant. Always associated with tough times.",
+      "isBreathingPanel": false,
+      "filename": "11_the_scary_place.jpg"
+    },
+    {
+      "order": 12,
+      "id": "3.2",
+      "title": "What Comes Out",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/d6379a2f-86b9-4f54-b817-f1853bd45c90/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "The darkness brought things out of me that others didn't like. That others would not find appropriate.",
+      "isBreathingPanel": false,
+      "filename": "12_what_comes_out.jpg"
+    },
+    {
+      "order": 13,
+      "id": "3.3",
+      "title": "No Reason to Stay",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/ffcebd2f-7630-40bc-a3ee-97b10362b0a5/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "I found no reason to stay in the darkness.",
+      "isBreathingPanel": false,
+      "filename": "13_no_reason_to_stay.jpg"
+    },
+    {
+      "order": 14,
+      "id": "B14",
+      "title": "The Space Between",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/4958ba60-807a-48b1-9c41-97d31a553827/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": null,
+      "isBreathingPanel": true,
+      "filename": "14_the_space_between.jpg"
+    },
+    {
+      "order": 15,
+      "id": "4.1",
+      "title": "The Adult",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/eee24da4-1ced-4e69-935c-1178f3cc2763/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "As I grew into an adult, I started to realize there is value in the darkness.",
+      "isBreathingPanel": false,
+      "filename": "15_the_adult.jpg"
+    },
+    {
+      "order": 16,
+      "id": "4.2",
+      "title": "The Power",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/74fb8e18-b049-48d5-afea-362151e9a1df/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "The darkness has great power. That power can be very scary.",
+      "isBreathingPanel": false,
+      "filename": "16_the_power.jpg"
+    },
+    {
+      "order": 17,
+      "id": "4.3",
+      "title": "The Questions",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/03bdbb05-b5b5-4998-8d3e-0d072e79f6f7/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "How do you spend your time in the darkness and use it to maintain balance?",
+      "isBreathingPanel": false,
+      "filename": "17_the_questions.jpg"
+    },
+    {
+      "order": 18,
+      "id": "5.1",
+      "title": "The Decision",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/d4ea6d5f-6e83-44af-8d4a-732397bb25cb/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "One of my journeys into the darkness, I decided to embrace it.",
+      "isBreathingPanel": false,
+      "filename": "18_the_decision.jpg"
+    },
+    {
+      "order": 19,
+      "id": "5.2",
+      "title": "The Sleepless Night",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/12fe8f74-391f-4c01-be99-21b9a6d88f73/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Unable to sleep, completely engulfed, I closed my eyes and let myself sink deep into the darkness.",
+      "isBreathingPanel": false,
+      "filename": "19_the_sleepless_night.jpg"
+    },
+    {
+      "order": 20,
+      "id": "5.3",
+      "title": "The Landscape Opens",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/5e02f23d-e5e3-43a3-999a-38e94ce0751c/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": null,
+      "isBreathingPanel": false,
+      "filename": "20_the_landscape_opens.jpg"
+    },
+    {
+      "order": 21,
+      "id": "5.4",
+      "title": "Self-Doubt",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/1e73c330-647c-4faa-a62b-52b5176cfcfb/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Self-Doubt\u2014a huge beast standing there, beating its chest, towering above me.",
+      "isBreathingPanel": false,
+      "filename": "21_self_doubt.jpg"
+    },
+    {
+      "order": 22,
+      "id": "5.5",
+      "title": "Discouragement",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/28e158e8-2dc0-4454-8e53-c044746a8071/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Discouragement\u2014that bottomless pit of quicksand.",
+      "isBreathingPanel": false,
+      "filename": "22_discouragement.jpg"
+    },
+    {
+      "order": 23,
+      "id": "5.6",
+      "title": "Fear",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/8fedc1d4-9071-4a29-a41f-8a648635e27c/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Fear\u2014rearing up like a raging fire of darkness.",
+      "isBreathingPanel": false,
+      "filename": "23_fear.jpg"
+    },
+    {
+      "order": 24,
+      "id": "5.7",
+      "title": "The Unfamiliar Face",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/5ae3fc13-adbb-4b1d-95a9-20f4990b979a/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "An unfamiliar face, off in the distance.",
+      "isBreathingPanel": false,
+      "filename": "24_the_unfamiliar_face.jpg"
+    },
+    {
+      "order": 25,
+      "id": "5.8",
+      "title": "The Realization",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/27d23f16-0b74-42dd-b198-cfa990befa17/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "This is all in my head. This is uniquely my journey. I can handle this. I am in control.",
+      "isBreathingPanel": false,
+      "filename": "25_the_realization.jpg"
+    },
+    {
+      "order": 26,
+      "id": "6.1",
+      "title": "The Choice",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/4d31ad4b-1784-44d0-9b58-07d70fd37a53/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "I realized I had a choice about what happens here in the darkness.",
+      "isBreathingPanel": false,
+      "filename": "26_the_choice.jpg"
+    },
+    {
+      "order": 27,
+      "id": "6.2",
+      "title": "The Sitting Down",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/d738546d-7bcd-4848-8088-3546100172d3/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": null,
+      "isBreathingPanel": false,
+      "filename": "27_the_sitting_down.jpg"
+    },
+    {
+      "order": 28,
+      "id": "6.3",
+      "title": "The Invitation",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/757ae817-0ff3-4fd1-bf4e-8b574ea9288c/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "I sat down and invited him to join me.",
+      "isBreathingPanel": false,
+      "filename": "28_the_invitation.jpg"
+    },
+    {
+      "order": 29,
+      "id": "6.4",
+      "title": "The Conversation",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/47f3576a-5231-44f5-b419-9be8a4ca7636/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "We discussed a good many things.",
+      "isBreathingPanel": false,
+      "filename": "29_the_conversation.jpg"
+    },
+    {
+      "order": 30,
+      "id": "6.5",
+      "title": "Scary and Enlightening",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/ccb808fd-dfdb-4b25-a861-3af5e7ce92b0/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Scary and unpleasant. And at the same time\u2014enlightening. Even encouraging.",
+      "isBreathingPanel": false,
+      "filename": "30_scary_and_enlightening.jpg"
+    },
+    {
+      "order": 31,
+      "id": "6.6",
+      "title": "Another Way",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/1a42c197-18a4-4e4b-920a-b90754f65433/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "I realized another way to bring the light.",
+      "isBreathingPanel": false,
+      "filename": "31_another_way.jpg"
+    },
+    {
+      "order": 32,
+      "id": "B32",
+      "title": "Liminal Space",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/39600421-7eea-474b-8c5b-f4fe90b4ba9e/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": null,
+      "isBreathingPanel": true,
+      "filename": "32_liminal_space.jpg"
+    },
+    {
+      "order": 33,
+      "id": "7.1",
+      "title": "The Transition",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/be61e8ff-3ebe-4777-bf2d-11e4941c88ff/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "As the transition from darkness to light came, I realized another lesson: personal growth.",
+      "isBreathingPanel": false,
+      "filename": "33_the_transition.jpg"
+    },
+    {
+      "order": 34,
+      "id": "7.2",
+      "title": "Seeing the Flaws",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/9b90d74e-c6ca-4568-b6dc-d15aa9b3724a/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "By sitting down with Self-Doubt, I was able to face some of my flaws and discern ways to make improvements.",
+      "isBreathingPanel": false,
+      "filename": "34_seeing_the_flaws.jpg"
+    },
+    {
+      "order": 35,
+      "id": "7.3",
+      "title": "The Path Forward",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/7629cd12-a595-444a-93a3-7586ee319e92/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "These changes won't be easy. Changing one's core is never easy. But it is possible.",
+      "isBreathingPanel": false,
+      "filename": "35_the_path_forward.jpg"
+    },
+    {
+      "order": 36,
+      "id": "8.1",
+      "title": "The Cycles",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/e2c1900e-1e9d-4119-a945-5ccb12e09e05/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Through these cycles of light and dark over the years, I learned.",
+      "isBreathingPanel": false,
+      "filename": "36_the_cycles.jpg"
+    },
+    {
+      "order": 37,
+      "id": "8.2",
+      "title": "Balance Redefined",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/3abcfc65-3733-4f72-a5f4-e8ea001d674f/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Balance isn't spending equal time in both phases. Balance is embracing the darkness and learning what it must teach.",
+      "isBreathingPanel": false,
+      "filename": "37_balance_redefined.jpg"
+    },
+    {
+      "order": 38,
+      "id": "8.3",
+      "title": "Embracing",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/bb18e6ef-4c24-47bd-be71-4f59a2aa14a8/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "The darkness isn't something to be feared. It's something to be embraced. This is where true growth is made.",
+      "isBreathingPanel": false,
+      "filename": "38_embracing.jpg"
+    },
+    {
+      "order": 39,
+      "id": "8.4",
+      "title": "The Teacher",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/73638d8a-8206-48f1-9504-5f5b327fb375/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": null,
+      "isBreathingPanel": false,
+      "filename": "39_the_teacher.jpg"
+    },
+    {
+      "order": 40,
+      "id": "B40",
+      "title": "The Edge",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/9a082f6c-76cc-4478-a420-d4f66a4e1706/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": null,
+      "isBreathingPanel": true,
+      "filename": "40_the_edge.jpg"
+    },
+    {
+      "order": 41,
+      "id": "9.1",
+      "title": "The Light for Others",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/06c2903a-3da0-43aa-a91f-a18820378a3e/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "When you begin to build and maintain balance, you become a light for others. A sort of beacon.",
+      "isBreathingPanel": false,
+      "filename": "41_the_light_for_others.jpg"
+    },
+    {
+      "order": 42,
+      "id": "9.2",
+      "title": "Sitting with Another",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/8abe7168-60ce-4f41-bab6-abd896448029/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "This help comes in the form of encouragement, understanding, and support.",
+      "isBreathingPanel": false,
+      "filename": "42_sitting_with_another.jpg"
+    },
+    {
+      "order": 43,
+      "id": "9.3",
+      "title": "The Return",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/7b39e559-2db7-491b-85d6-776272cac629/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "When you can help others through their darkness, they are given the ability to return the favor.",
+      "isBreathingPanel": false,
+      "filename": "43_the_return.jpg"
+    },
+    {
+      "order": 44,
+      "id": "9.4",
+      "title": "Still Your Journey",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/30ebf26b-dde9-4fd3-aac1-818a06e05db3/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "Your journey into and back out of the darkness is still your journey. You'll still need to put in the work and walk the path.",
+      "isBreathingPanel": false,
+      "filename": "44_still_your_journey.jpg"
+    },
+    {
+      "order": 45,
+      "id": "10.1",
+      "title": "The Maintenance",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/d32ed403-37a8-4c0f-b25e-f4b9523a634e/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "The tricky part is the maintenance of balance.",
+      "isBreathingPanel": false,
+      "filename": "45_the_maintenance.jpg"
+    },
+    {
+      "order": 46,
+      "id": "10.2",
+      "title": "Never Pleasant",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/f1b8c95b-c11b-45bf-8d0d-d869a2dfe094/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": "No matter how good you get at the darkness, it's never pleasant. If it were, it wouldn't be the darkness.",
+      "isBreathingPanel": false,
+      "filename": "46_never_pleasant.jpg"
+    },
+    {
+      "order": 47,
+      "id": "10.3",
+      "title": "And Then He Sat Down Again",
+      "cdnUrl": "https://cdn.leonardo.ai/users/20e5623d-9152-4f40-ba62-a37445be6fcb/generations/1207f08f-f692-49c4-a313-2e58c7a71400/segments/1:1:1/Lucid_Origin_moody_atmospheric_photography_of_Sandman_comic_st_0.jpg",
+      "dialogue": null,
+      "isBreathingPanel": false,
+      "filename": "47_and_then_he_sat_down_again.jpg"
+    }
+  ]
+}

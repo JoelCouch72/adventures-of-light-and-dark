@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="none">
+  <defs>
+    <!-- Rough edge filter for hand-drawn feel -->
+    <filter id="roughEdge" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    
+    <!-- Subtle texture overlay -->
+    <filter id="inkTexture">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.15 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  
+  <!-- Outer frame - Writer's Blood darkest -->
+  <g filter="url(#roughEdge)">
+    <!-- Top edge -->
+    <path d="M 0,0 
+             C 50,2 150,-1 300,1 
+             C 500,3 700,-2 960,1 
+             C 1200,-1 1400,2 1600,0 
+             C 1750,2 1850,-1 1920,1
+             L 1920,45
+             C 1800,48 1600,42 1400,46
+             C 1100,43 800,47 500,44
+             C 300,46 150,43 0,45
+             Z" 
+          fill="#0a0000" filter="url(#inkTexture)"/>
+    
+    <!-- Bottom edge -->
+    <path d="M 0,1035 
+             C 100,1032 300,1038 500,1034 
+             C 750,1037 1000,1033 1300,1036 
+             C 1550,1033 1750,1037 1920,1035
+             L 1920,1080
+             C 1800,1078 1500,1082 1200,1079
+             C 900,1081 600,1078 300,1080
+             C 150,1079 50,1081 0,1080
+             Z" 
+          fill="#0a0000" filter="url(#inkTexture)"/>
+    
+    <!-- Left edge -->
+    <path d="M 0,0 
+             L 45,0
+             C 42,100 48,250 44,400
+             C 47,550 43,700 46,850
+             C 43,950 47,1020 45,1080
+             L 0,1080
+             C 2,900 -1,700 1,540
+             C -1,350 2,150 0,0
+             Z" 
+          fill="#0a0000" filter="url(#inkTexture)"/>
+    
+    <!-- Right edge -->
+    <path d="M 1875,0 
+             C 1878,150 1872,300 1876,500
+             C 1873,700 1877,900 1875,1080
+             L 1920,1080
+             C 1918,850 1922,600 1919,400
+             C 1921,200 1918,50 1920,0
+             Z" 
+          fill="#0a0000" filter="url(#inkTexture)"/>
+  </g>
+  
+  <!-- Inner rough edge - slightly lighter blood for depth -->
+  <g filter="url(#roughEdge)">
+    <path d="M 40,40 
+             C 100,38 300,43 500,39
+             C 800,42 1100,38 1400,41
+             C 1650,39 1800,42 1880,40
+             L 1880,43
+             C 1700,46 1400,42 1100,45
+             C 800,43 500,46 200,44
+             C 100,45 60,43 40,44
+             Z" 
+          fill="#0d0000" opacity="0.7"/>
+    
+    <path d="M 40,1036
+             C 150,1038 400,1034 700,1037
+             C 1000,1035 1300,1038 1600,1036
+             C 1750,1037 1850,1035 1880,1037
+             L 1880,1040
+             C 1700,1042 1400,1039 1100,1041
+             C 700,1039 350,1042 40,1040
+             Z" 
+          fill="#0d0000" opacity="0.7"/>
+  </g>
+</svg>
