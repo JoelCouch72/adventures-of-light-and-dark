@@ -55,7 +55,9 @@ body {
   background-color: var(--color-void);
   color: var(--color-warm);
   min-height: 100vh;
+  min-height: 100dvh; /* Dynamic viewport height for mobile */
   overflow: hidden;
+  touch-action: pan-y; /* Allow vertical scroll, we handle horizontal swipe */
 }
 
 /* ========================================
@@ -67,6 +69,7 @@ body {
   z-index: 1;
   width: 100%;
   height: 100vh;
+  height: 100dvh; /* Dynamic viewport height for mobile */
 }
 
 .screen {
@@ -363,16 +366,101 @@ body {
 
 @media (max-width: 768px) {
   :root {
-    --space-md: 1.5rem;
-    --space-lg: 3rem;
+    --space-md: 1rem;
+    --space-lg: 2rem;
+  }
+
+  #panel-screen {
+    padding: var(--space-sm);
+    padding-bottom: 70px;
+  }
+
+  .panel-container {
+    height: calc(100dvh - 120px);
   }
 
   .panel-image-wrapper {
     aspect-ratio: 4 / 3;
   }
 
+  .panel-text {
+    padding: 0 var(--space-xs);
+  }
+
+  .panel-title {
+    font-size: 0.65rem;
+    margin-bottom: var(--space-xs);
+  }
+
   .panel-nav {
     gap: var(--space-sm);
+    padding: var(--space-sm);
+  }
+
+  .nav-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  .subtitle {
+    margin-bottom: var(--space-md);
+  }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+  :root {
+    --space-sm: 0.75rem;
+  }
+
+  .title-content h1 {
+    font-size: 2rem;
+  }
+
+  .dialogue {
+    font-size: 1rem;
+  }
+}
+
+/* Landscape on mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  #panel-screen {
+    padding: var(--space-xs);
+    padding-bottom: 60px;
+  }
+
+  .panel-container {
+    flex-direction: row;
+    height: calc(100dvh - 70px);
+    gap: var(--space-sm);
+  }
+
+  .panel-image-wrapper {
+    aspect-ratio: 16 / 10;
+    max-width: 55%;
+    max-height: 100%;
+  }
+
+  .panel-text {
+    max-width: 40%;
+    text-align: left;
+  }
+
+  .panel-nav {
+    padding: var(--space-xs);
+  }
+
+  .nav-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .act-title {
+    margin-bottom: var(--space-sm);
+  }
+
+  .act-title .act-name {
+    font-size: 1.75rem;
   }
 }
 

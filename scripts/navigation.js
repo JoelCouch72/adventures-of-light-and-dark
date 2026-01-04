@@ -10,6 +10,13 @@ class PanelNavigation {
     this.currentIndex = 0;
     this.isTransitioning = false;
 
+    // Touch handling
+    this.touchStartX = 0;
+    this.touchStartY = 0;
+    this.touchEndX = 0;
+    this.touchEndY = 0;
+    this.minSwipeDistance = 50;
+
     // DOM Elements
     this.elements = {
       titleScreen: document.getElementById('title-screen'),
@@ -101,10 +108,49 @@ class PanelNavigation {
     // Keyboard navigation
     document.addEventListener('keydown', (e) => this.handleKeydown(e));
 
+    // Touch/swipe navigation
+    document.addEventListener('touchstart', (e) => this.handleTouchStart(e), { passive: true });
+    document.addEventListener('touchend', (e) => this.handleTouchEnd(e), { passive: true });
+
     // Image load handler
     this.elements.panelImage.addEventListener('load', () => {
       this.elements.panelImage.classList.add('loaded');
     });
+  }
+
+  handleTouchStart(e) {
+    this.touchStartX = e.changedTouches[0].screenX;
+    this.touchStartY = e.changedTouches[0].screenY;
+  }
+
+  handleTouchEnd(e) {
+    if (this.isTransitioning) return;
+
+    this.touchEndX = e.changedTouches[0].screenX;
+    this.touchEndY = e.changedTouches[0].screenY;
+
+    const deltaX = this.touchEndX - this.touchStartX;
+    const deltaY = this.touchEndY - this.touchStartY;
+
+    // Only handle horizontal swipes (ignore if vertical movement is greater)
+    if (Math.abs(deltaX) < this.minSwipeDistance || Math.abs(deltaY) > Math.abs(deltaX)) {
+      return;
+    }
+
+    // Swipe left = next, swipe right = previous
+    if (deltaX < 0) {
+      // Swiped left
+      if (this.elements.panelScreen.classList.contains('active')) {
+        this.next();
+      } else if (this.elements.titleScreen.classList.contains('active')) {
+        this.begin();
+      }
+    } else {
+      // Swiped right
+      if (this.elements.panelScreen.classList.contains('active')) {
+        this.previous();
+      }
+    }
   }
 
   handleKeydown(e) {
